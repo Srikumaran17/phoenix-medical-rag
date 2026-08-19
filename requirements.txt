@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+pypdf
+sentence-transformers==2.2.2
+faiss-cpu==1.14.3
+numpy
+python-dotenv
+pydantic
+python-multipart
+huggingface-hub==0.14.1

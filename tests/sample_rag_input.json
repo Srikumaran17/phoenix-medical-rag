@@ -1,0 +1,43 @@
+{
+  "patient": {
+    "age": 58,
+    "gender": null,
+    "symptoms": [
+      "fever",
+      "shortness of breath"
+    ],
+    "duration": "3 days",
+    "progression": "getting worse",
+    "medical_history": [
+      "hypertension"
+    ],
+    "medications": [
+      "amlodipine"
+    ],
+    "observations": {}
+  },
+  "clinical": {
+    "findings": [
+      "Acute fever and progressively worsening shortness of breath over a 3-day period."
+    ],
+    "risk_categories": [
+      "Respiratory compromise",
+      "Infectious disease"
+    ],
+    "relevant_factors": [
+      "Age 58",
+      "Underlying cardiovascular history"
+    ],
+    "possible_conditions": [
+      "Community-acquired pneumonia",
+      "Lower respiratory tract infection"
+    ],
+    "supporting_observations": [
+      "Fever",
+      "Worsening shortness of breath"
+    ],
+    "uncertainty": "The exact cause requires further evaluation.",
+    "additional_information_needed": [],
+    "rag_query": "clinical evaluation of 58 year old with fever and progressive shortness of breath"
+  }
+}
